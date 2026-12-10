@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Akash Ardalkar – QA Analyst</title>
+<meta name="description" content="Akash Ardalkar, QA Analyst in Navi Mumbai. Manual testing, API testing (Postman), SQL validation and CI/CD (Jenkins) for a SaaS messaging platform.">
+<meta property="og:title" content="Akash Ardalkar – QA Analyst">
+<meta property="og:description" content="Manual testing, API testing and validation. Salesforce and Zoho integrations, Postman, MySQL, Jenkins.">
+<meta name="theme-color" content="#2350c8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E✅%3C/text%3E%3C/svg%3E">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}</script>
+<style>
+:root{--bg:#f7f8fa;--text:#151a22;--muted:#5d6675;--line:#dfe3ea;--accent:#2350c8;--pass:#1f8a5b;--hit:#e6f4ec;--chip:#fff;color-scheme:light}
+[data-theme=dark]{--bg:#10141b;--text:#e6eaf0;--muted:#97a1b0;--line:#2a323f;--accent:#7aa2ff;--pass:#4cc38a;--hit:#16301f;--chip:#171c25;color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(22px,env(safe-area-inset-right)) 0 max(22px,env(safe-area-inset-left))}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:6px;height:52px;overflow-x:auto;white-space:nowrap}
+nav a{padding:5px 10px;border-radius:6px;color:var(--muted);text-decoration:none;font-size:15px}
+nav a:hover,nav a.on{color:var(--text);background:var(--hit)}
+nav .sp{flex:1}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+.btn{display:inline-block;border:1px solid var(--line);background:var(--chip);padding:7px 14px;border-radius:6px;font-size:15px;text-decoration:none;color:var(--text)}
+.btn:hover{border-color:var(--accent)}
+.btn.p{background:var(--accent);border-color:var(--accent);color:var(--bg);font-weight:600}
+nav .btn{padding:4px 10px;font-size:14px}
+header{padding:56px 0 34px}
+h1{font:700 clamp(40px,8vw,62px)/1.05 Georgia,"Iowan Old Style",serif;letter-spacing:-.015em;margin:0 0 10px}
+.role{font-size:20px;margin:0}
+.lead{color:var(--muted);margin:6px 0 24px;max-width:56ch}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+section{padding:30px 0;border-top:1px solid var(--line)}
+h2{font:700 25px/1.2 Georgia,"Iowan Old Style",serif;margin:0 0 16px}
+p{margin:0 0 12px;max-width:68ch}
+.row{display:grid;grid-template-columns:150px 1fr;gap:4px 18px;padding:9px 0;border-top:1px dashed var(--line)}
+.row:first-of-type{border-top:0}
+.row>span{color:var(--muted);font-size:15px;padding-top:5px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{border:1px solid var(--line);background:var(--chip);padding:3px 11px;border-radius:4px;font-size:15px}
+button.chip:hover{border-color:var(--accent)}
+button.chip[aria-pressed=true]{background:var(--pass);border-color:var(--pass);color:#fff}
+.note{color:var(--muted);font-size:14px;margin:14px 0 0;min-height:22px}
+.tools{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.tools h2{margin:0}
+details{border-top:1px solid var(--line)}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:15px 2px;display:flex;align-items:baseline;gap:0 14px;flex-wrap:wrap}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;color:var(--accent);line-height:1;order:3;width:26px;text-align:right}
+details[open]>summary::after{content:"–"}
+.t{flex:1 1 0;min-width:0;order:1}
+.t b{display:block;font-size:17px}
+.t small{color:var(--muted);font-size:15px}
+.d{color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums;order:2}
+.body{padding:0 2px 14px}
+ul{margin:0;padding-left:20px}
+li{margin:3px 0;padding:3px 8px;border-radius:4px;transition:background .2s,opacity .2s}
+li.hit{background:var(--hit);box-shadow:inset 3px 0 var(--pass)}
+li.hit::marker{color:var(--pass)}
+li.dim{opacity:.4}
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.edu small,.edu em{display:block;color:var(--muted);font-style:normal;font-size:15px}
+footer{padding:26px 0 60px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media(max-width:620px){.row,.edu{grid-template-columns:1fr}.row>span{padding-top:0}header{padding-top:36px}
+.actions{display:grid;grid-template-columns:1fr 1fr}
+.actions .btn{display:flex;align-items:center;justify-content:center;min-height:46px;text-align:center}
+.actions .p,#phone{grid-column:1/-1}
+.chip{padding:7px 13px}
+nav a{padding:9px 12px}
+.tools .btn{padding:9px 14px}
+summary::after{order:2}.d{order:3;flex-basis:100%;margin-top:2px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{:root{--bg:#fff;--text:#000;--muted:#444;--line:#bbb;--accent:#000;--hit:#fff;--chip:#fff}
+nav,.actions,.note,.tools button{display:none!important}body{font-size:10.5pt;line-height:1.5}header{padding:0 0 12px}section{padding:14px 0;break-inside:avoid}
+summary::after{display:none}li.dim{opacity:1}li.hit{box-shadow:none}.lead{margin-bottom:6px}}
+@page{margin:14mm}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a href="#about">About</a><a href="#skills">Skills</a><a href="#exp">Experience</a><a href="#wins">Highlights</a><a href="#edu">Education</a>
+<span class="sp"></span><button class="btn" id="theme" type="button">Dark mode</button>
+</div></nav>
+
+<main class="wrap">
+<header>
+<h1>Akash Ardalkar</h1>
+<p class="role">QA Analyst, Navi Mumbai</p>
+<p class="lead">I test a SaaS messaging platform and its Salesforce and Zoho integrations: manual testing, API checks in Postman and data validation in MySQL.</p>
+<div class="actions">
+<a class="btn p" href="mailto:akashardalkar1@gmail.com">Email me</a>
+<a class="btn" href="https://www.linkedin.com/in/akashardalkar" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="https://github.com/akashardalkar" target="_blank" rel="noopener">GitHub</a>
+<a class="btn" id="phone" hidden></a>
+</div>
+</header>
+
+<section id="about">
+<h2>About</h2>
+<p>QA Analyst with 3+ years of experience in manual testing and validation of a SaaS messaging platform with CRM integrations at Screen Magic (SMS Magic). Hands-on with writing and maintaining test cases, API testing with Postman, data checks in MySQL, and CI/CD with Jenkins, Git and GitHub.</p>
+<p>Experienced in testing Salesforce and Zoho integrations and in preparing and giving client demos. Electronics and Telecommunication engineer with earlier experience in spatial data quality checks and data center operations.</p>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="row"><span>Testing</span><div class="chips"><button class="chip" data-k="manual">Manual testing</button><button class="chip" data-k="testcases">Test cases</button><button class="chip" data-k="bugs">Bug tracking</button><button class="chip" data-k="regression">Regression testing</button><button class="chip" data-k="integration">Integration testing</button><button class="chip" data-k="validation">Validation</button></div></div>
+<div class="row"><span>API testing</span><div class="chips"><button class="chip" data-k="postman">Postman</button></div></div>
+<div class="row"><span>CI/CD and version control</span><div class="chips"><button class="chip" data-k="jenkins">Jenkins</button><button class="chip" data-k="git">Git</button><button class="chip" data-k="github">GitHub</button></div></div>
+<div class="row"><span>Database</span><div class="chips"><button class="chip" data-k="mysql">MySQL</button><button class="chip" data-k="sql">SQL</button></div></div>
+<div class="row"><span>Methodology</span><div class="chips"><button class="chip" data-k="agile">Agile / Scrum</button><span class="chip">Sprint planning</span></div></div>
+<div class="row"><span>Integrations</span><div class="chips"><button class="chip" data-k="salesforce">Salesforce</button><button class="chip" data-k="zoho">Zoho CRM</button></div></div>
+<div class="row"><span>Working with people</span><div class="chips"><button class="chip" data-k="demos">Client demos</button><button class="chip" data-k="uiux">UI/UX feedback</button><span class="chip">Communication</span><span class="chip">Team coordination</span></div></div>
+<div class="row"><span>Also used</span><div class="chips"><button class="chip" data-k="sahi">Sahi Pro (basic automation)</button></div></div>
+<p class="note" id="note" aria-live="polite">Click any skill to see where I have used it.</p>
+</section>
+
+<section id="exp">
+<div class="tools"><h2>Experience</h2><button class="btn" type="button" id="all">Expand all</button></div>
+<details><summary><span class="t"><b>QA Analyst</b><small>Screen Magic Mobile Media, product SMS Magic</small></span><span class="d">Jan 2024 to present</span></summary>
+<div class="body"><ul>
+<li data-k="manual agile validation">Perform manual testing and validation of new features and releases in Agile sprints for the SMS Magic product.</li>
+<li data-k="testcases manual">Write, review and maintain test cases, and update them as features change.</li>
+<li data-k="postman mysql sql validation">Do API testing with Postman and verify data in MySQL using SQL queries.</li>
+<li data-k="salesforce zoho integration">Test and validate Salesforce and Zoho CRM integrations within the Conversive platform.</li>
+<li data-k="jenkins git github">Work with Jenkins (CI/CD), Git and GitHub as part of the regular build and release workflow.</li>
+<li data-k="bugs uiux">Log, track and retest defects with developers and the product team, and collaborate with UI/UX on interface improvements.</li>
+<li data-k="demos">Prepare and give product demos to clients.</li>
+</ul></div></details>
+<details><summary><span class="t"><b>QA Intern</b><small>Screen Magic Mobile Media, product SMS Magic</small></span><span class="d">25 May 2023 to Dec 2023</span></summary>
+<div class="body"><ul>
+<li data-k="testcases bugs manual">Learned the product and the QA process; executed test cases and reported bugs.</li>
+<li data-k="regression sahi">Assisted in regression testing and basic automation with Sahi Pro.</li>
+<li>Converted to a full-time QA Analyst based on performance.</li>
+</ul></div></details>
+<details><summary><span class="t"><b>Spatial Data Specialist 1</b><small>Thinkparms Infotech, client Here Technology</small></span><span class="d">8 months</span></summary>
+<div class="body"><ul>
+<li>Analysed LiDAR drives, satellite imagery and video files using in-house Java-based tools (EarthScape, Atlas).</li>
+<li>Performed quality checks on map data to ensure accuracy.</li>
+</ul></div></details>
+<details><summary><span class="t"><b>Server Engineer</b><small>Sysnet Global, client Reliance Jio</small></span><span class="d">6 months</span></summary>
+<div class="body"><ul>
+<li>Supported a data center monitoring around 20,000 HPE servers and maintaining blade servers.</li>
+<li>Configured, administered and troubleshot HP ProLiant Gen 8, 9 and 10 servers, including iLO setup.</li>
+</ul></div></details>
+</section>
+
+<section id="wins">
+<h2>Highlights</h2>
+<ul>
+<li>Converted from QA Intern to full-time QA Analyst at Screen Magic within about 7 months, based on performance.</li>
+<li>Tested and validated Salesforce and Zoho CRM integrations end to end within the Conversive platform.</li>
+<li>Built practical QA skills across API testing (Postman), SQL (MySQL) and CI/CD (Jenkins), alongside manual testing.</li>
+</ul>
+</section>
+
+<section id="edu">
+<h2>Education</h2>
+<div class="edu">
+<div><b>B.E. in Electronics and Telecommunication</b><em>Mumbai University</em><small>Saraswati College of Engineering, Kharghar, Navi Mumbai</small><small>2016 to 2020</small></div>
+<div><b>Diploma in Electronics Engineering</b><em>MSBTE Mumbai</em><small>Terna Polytechnic, Nerul, Navi Mumbai</small><small>2011 to 2016</small></div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap">Akash Ardalkar. GitHub: akashardalkar. HackerRank: @akashardalkar1.</div></footer>
+
+<script>
+const $=(s)=>[...document.querySelectorAll(s)];
+const root=document.documentElement,themeBtn=document.getElementById('theme');
+const label=()=>themeBtn.textContent=root.dataset.theme==='dark'?'Light mode':'Dark mode';
+label();
+themeBtn.onclick=()=>{const t=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=t;label();try{localStorage.setItem('theme',t)}catch(e){}};
+
+const ph=document.getElementById('phone');
+{const n=['+91','95941','89844'].join(' ');ph.textContent='Call '+n;ph.href='tel:'+n.replace(/ /g,'');ph.hidden=false}
+
+let was=[];
+addEventListener('beforeprint',()=>{was=$('details').map(d=>{const o=d.open;d.open=true;return o})});
+addEventListener('afterprint',()=>$('details').forEach((d,i)=>d.open=was[i]));
+
+const ds=$('#exp details'),allBtn=document.getElementById('all');
+const sync=()=>{allBtn.textContent=ds.every(d=>d.open)?'Collapse all':'Expand all'};
+ds.forEach(d=>d.addEventListener('toggle',sync));
+allBtn.onclick=()=>{const o=!ds.every(d=>d.open);ds.forEach(d=>d.open=o)};
+sync();
+
+const note=document.getElementById('note'),tip=note.textContent,chips=$('.chip[data-k]'),items=$('li[data-k]');
+let on=null;
+chips.forEach(c=>c.onclick=()=>{
+  on=on===c.dataset.k?null:c.dataset.k;
+  chips.forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.k===on)));
+  let n=0;
+  items.forEach(li=>{const m=!!on&&li.dataset.k.split(' ').includes(on);if(m)n++;li.classList.toggle('hit',m);li.classList.toggle('dim',!!on&&!m);if(m)li.closest('details').open=true});
+  note.textContent=on?c.textContent+' appears in '+n+(n===1?' place':' places')+' under Experience. Click it again to clear.':tip;
+});
+
+const links=$('nav a[href^="#"]');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-40% 0px -55% 0px'});
+$('main section').forEach(s=>io.observe(s));
+</script>
+</body>
+</html>
